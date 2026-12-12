@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#4fb58c"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="900" fill="#0a0c0f"/>
+  <g stroke="#f1efe6" stroke-opacity="0.03">
+    <path d="M0 150 H1600 M0 300 H1600 M0 450 H1600 M0 600 H1600 M0 750 H1600"/>
+    <path d="M200 0 V900 M400 0 V900 M600 0 V900 M800 0 V900 M1000 0 V900 M1200 0 V900 M1400 0 V900"/>
+  </g>
+
+  <!-- header -->
+  <text x="70" y="78" fill="#4fb58c" font-size="15" letter-spacing="5">PHONE → SERVER → CARD GATEWAY → KITCHEN</text>
+  <text x="70" y="120" fill="#f1efe6" font-size="34" font-weight="700" letter-spacing="1">A PAID ORDER THE KITCHEN NEVER SEES IS THE ONE FAILURE</text>
+  <text x="1530" y="78" fill="#8f8c80" font-size="13" letter-spacing="3" text-anchor="end">ZAMANI GRILL — THE ORDER PATH</text>
+  <path d="M70 145 H1530" stroke="#f1efe6" stroke-opacity="0.12"/>
+
+  <!-- 01 phone -->
+  <g>
+    <rect x="70" y="180" width="268" height="320" rx="14" fill="#10151b" stroke="#f1efe6" stroke-opacity="0.2"/>
+    <text x="90" y="216" fill="#4fb58c" font-size="12" letter-spacing="2">01 · THE PHONE</text>
+    <text x="90" y="254" fill="#f1efe6" font-size="20" font-weight="700">ADD TO TICKET</text>
+    <text x="90" y="280" fill="#8f8c80" font-size="13">menu rendered from JSON</text>
+    <path d="M90 298 H318" stroke="#f1efe6" stroke-opacity="0.1"/>
+    <text x="90" y="328" fill="#c9c6ba" font-size="13">· cart sends ids + qty only</text>
+    <text x="90" y="356" fill="#c9c6ba" font-size="13">· its prices are ignored</text>
+    <text x="90" y="384" fill="#c9c6ba" font-size="13">· 5 languages, 3 RTL</text>
+    <text x="90" y="412" fill="#c9c6ba" font-size="13">· pickup time, tip, notes</text>
+    <path d="M90 436 H318" stroke="#f1efe6" stroke-opacity="0.1"/>
+    <text x="90" y="468" fill="#f1efe6" font-size="13" font-weight="700">three taps to the ticket</text>
+  </g>
+  <path d="M341 340 H363" stroke="#4fb58c" stroke-width="2.5" marker-end="url(#arr)"/>
+
+  <!-- 02 order function -->
+  <g>
+    <rect x="368" y="180" width="268" height="320" rx="14" fill="#10151b" stroke="#f1efe6" stroke-opacity="0.2"/>
+    <text x="388" y="216" fill="#4fb58c" font-size="12" letter-spacing="2">02 · ORDER FUNCTION</text>
+    <text x="388" y="254" fill="#f1efe6" font-size="20" font-weight="700">RE-PRICE, SAVE</text>
+    <text x="388" y="280" fill="#8f8c80" font-size="13">serverless, own pages only</text>
+    <path d="M388 298 H616" stroke="#f1efe6" stroke-opacity="0.1"/>
+    <text x="388" y="328" fill="#c9c6ba" font-size="13">· every line re-priced</text>
+    <text x="388" y="356" fill="#c9c6ba" font-size="13">· open hours, pause switch</text>
+    <text x="388" y="384" fill="#c9c6ba" font-size="13">· tax, tip capped by server</text>
+    <text x="388" y="412" fill="#c9c6ba" font-size="13">· 8 attempts / min at edge</text>
+    <path d="M388 436 H616" stroke="#f1efe6" stroke-opacity="0.1"/>
+    <text x="388" y="468" fill="#f1efe6" font-size="13" font-weight="700">can't save → refused</text>
+  </g>
+  <path d="M639 340 H661" stroke="#4fb58c" stroke-width="2.5" marker-end="url(#arr)"/>
+
+  <!-- 03 hosted payment page -->
+  <g>
+    <rect x="666" y="180" width="268" height="320" rx="14" fill="#10151b" stroke="#f1efe6" stroke-opacity="0.2"/>
+    <text x="686" y="216" fill="#4fb58c" font-size="12" letter-spacing="2">03 · HOSTED PAY PAGE</text>
+    <text x="686" y="254" fill="#f1efe6" font-size="20" font-weight="700">CARD OFF-SITE</text>
+    <text x="686" y="280" fill="#8f8c80" font-size="13">Authorize.net Accept Hosted</text>
+    <path d="M686 298 H914" stroke="#f1efe6" stroke-opacity="0.1"/>
+    <text x="686" y="328" fill="#c9c6ba" font-size="13">· exact order total sent</text>
+    <text x="686" y="356" fill="#c9c6ba" font-size="13">· card data never on site</text>
+    <text x="686" y="384" fill="#c9c6ba" font-size="13">· order waits as PENDING</text>
+    <text x="686" y="412" fill="#c9c6ba" font-size="13">· kitchen not told yet</text>
+    <path d="M686 436 H914" stroke="#f1efe6" stroke-opacity="0.1"/>
+    <text x="686" y="468" fill="#f1efe6" font-size="13" font-weight="700">no page → marked failed</text>
+  </g>
+  <path d="M937 340 H959" stroke="#4fb58c" stroke-width="2.5" marker-end="url(#arr)"/>
+
+  <!-- 04 signed notice (the gate) -->
+  <g>
+    <rect x="964" y="180" width="268" height="320" rx="14" fill="#10151b" stroke="#4fb58c" stroke-opacity="0.28" stroke-width="8"/>
+    <rect x="964" y="180" width="268" height="320" rx="14" fill="none" stroke="#4fb58c" stroke-opacity="0.75" stroke-width="2"/>
+    <text x="984" y="216" fill="#4fb58c" font-size="12" letter-spacing="2">04 · SIGNED NOTICE</text>
+    <text x="984" y="254" fill="#4fb58c" font-size="20" font-weight="700">TWO CHECKS</text>
+    <text x="984" y="280" fill="#8f8c80" font-size="13">before a payment is believed</text>
+    <path d="M984 298 H1212" stroke="#f1efe6" stroke-opacity="0.1"/>
+    <text x="984" y="328" fill="#f1efe6" font-size="13">1  HMAC-SHA512 signature</text>
+    <text x="984" y="356" fill="#f1efe6" font-size="13">2  gateway asked directly:</text>
+    <text x="1008" y="384" fill="#c9c6ba" font-size="13">order no · approved ·</text>
+    <text x="1008" y="412" fill="#c9c6ba" font-size="13">the exact amount</text>
+    <path d="M984 436 H1212" stroke="#f1efe6" stroke-opacity="0.1"/>
+    <text x="984" y="468" fill="#f1efe6" font-size="13" font-weight="700">all match → marked </text>
+    <text x="1133" y="468" fill="#d9a441" font-size="13" font-weight="700">PAID</text>
+  </g>
+  <path d="M1235 340 H1257" stroke="#4fb58c" stroke-width="2.5" marker-end="url(#arr)"/>
+
+  <!-- 05 kitchen screen -->
+  <g>
+    <rect x="1262" y="180" width="268" height="320" rx="14" fill="#10151b" stroke="#f1efe6" stroke-opacity="0.2"/>
+    <text x="1282" y="216" fill="#4fb58c" font-size="12" letter-spacing="2">05 · KITCHEN SCREEN</text>
+    <text x="1282" y="254" fill="#f1efe6" font-size="20" font-weight="700">ALARM TILL ACCEPT</text>
+    <text x="1282" y="280" fill="#8f8c80" font-size="13">visible only once paid</text>
+    <path d="M1282 298 H1510" stroke="#f1efe6" stroke-opacity="0.1"/>
+    <text x="1282" y="328" fill="#c9c6ba" font-size="13">· accept with a prep time</text>
+    <text x="1282" y="356" fill="#c9c6ba" font-size="13">· 80mm ticket prints</text>
+    <text x="1282" y="384" fill="#c9c6ba" font-size="13">· ready → picked up</text>
+    <text x="1282" y="412" fill="#c9c6ba" font-size="13">· staff can pause orders</text>
+    <path d="M1282 436 H1510" stroke="#f1efe6" stroke-opacity="0.1"/>
+    <text x="1282" y="468" fill="#f1efe6" font-size="13" font-weight="700">times from the database</text>
+  </g>
+
+  <!-- safety nets -->
+  <text x="70" y="556" fill="#4fb58c" font-size="13" letter-spacing="4">WHEN SOMETHING GOES WRONG</text>
+  <text x="1530" y="556" fill="#8f8c80" font-size="13" letter-spacing="3" text-anchor="end">ONE SCHEDULED FUNCTION, EVERY MINUTE</text>
+  <path d="M70 574 H1530" stroke="#f1efe6" stroke-opacity="0.12"/>
+
+  <g>
+    <rect x="70" y="598" width="347" height="212" rx="12" fill="#10151b" stroke="#f1efe6" stroke-opacity="0.2"/>
+    <text x="90" y="630" fill="#8f8c80" font-size="12" letter-spacing="2">THE NOTICE NEVER ARRIVES</text>
+    <text x="90" y="664" fill="#f1efe6" font-size="16" font-weight="700">RECONCILE EVERY MINUTE</text>
+    <path d="M90 682 H397" stroke="#f1efe6" stroke-opacity="0.1"/>
+    <text x="90" y="712" fill="#c9c6ba" font-size="13">pending orders are checked against</text>
+    <text x="90" y="738" fill="#c9c6ba" font-size="13">the gateway's unsettled and</text>
+    <text x="90" y="764" fill="#c9c6ba" font-size="13">just-settled payments, then run</text>
+    <text x="90" y="790" fill="#c9c6ba" font-size="13">through the same two checks</text>
+
+    <rect x="441" y="598" width="347" height="212" rx="12" fill="#10151b" stroke="#f1efe6" stroke-opacity="0.2"/>
+    <text x="461" y="630" fill="#8f8c80" font-size="12" letter-spacing="2">NOBODY ACCEPTS</text>
+    <text x="461" y="664" fill="#f1efe6" font-size="16" font-weight="700">BACKUP ALERT AT 3 MINUTES</text>
+    <path d="M461 682 H768" stroke="#f1efe6" stroke-opacity="0.1"/>
+    <text x="461" y="712" fill="#c9c6ba" font-size="13">waiting orders are claimed first,</text>
+    <text x="461" y="738" fill="#c9c6ba" font-size="13">so two overlapping runs can't both</text>
+    <text x="461" y="764" fill="#c9c6ba" font-size="13">alert; a send that fails releases</text>
+    <text x="461" y="790" fill="#c9c6ba" font-size="13">the claim for the next run</text>
+
+    <rect x="812" y="598" width="347" height="212" rx="12" fill="#10151b" stroke="#f1efe6" stroke-opacity="0.2"/>
+    <text x="832" y="630" fill="#8f8c80" font-size="12" letter-spacing="2">SCREEN, PRINTER OR GATEWAY DOWN</text>
+    <text x="832" y="664" fill="#f1efe6" font-size="16" font-weight="700">THREE STATUS LIGHTS</text>
+    <path d="M832 682 H1139" stroke="#f1efe6" stroke-opacity="0.1"/>
+    <text x="832" y="712" fill="#c9c6ba" font-size="13">the screen's own heartbeat, a</text>
+    <text x="832" y="738" fill="#c9c6ba" font-size="13">device check on the store PC, and</text>
+    <text x="832" y="764" fill="#c9c6ba" font-size="13">a gateway ping; a change of state</text>
+    <text x="832" y="790" fill="#c9c6ba" font-size="13">is reported once, not every minute</text>
+
+    <rect x="1183" y="598" width="347" height="212" rx="12" fill="#10151b" stroke="#f1efe6" stroke-opacity="0.2"/>
+    <text x="1203" y="630" fill="#8f8c80" font-size="12" letter-spacing="2">KITCHEN CANCELS A PAID ORDER</text>
+    <text x="1203" y="664" fill="#f1efe6" font-size="16" font-weight="700">VOID OR REFUND, IN FULL</text>
+    <path d="M1203 682 H1510" stroke="#f1efe6" stroke-opacity="0.1"/>
+    <text x="1203" y="712" fill="#c9c6ba" font-size="13">only the payment recorded on that</text>
+    <text x="1203" y="738" fill="#c9c6ba" font-size="13">order; the screen can't name a</text>
+    <text x="1203" y="764" fill="#c9c6ba" font-size="13">card or an amount; a refusal shows</text>
+    <text x="1203" y="790" fill="#c9c6ba" font-size="13">"Refund needed" until it's done</text>
+  </g>
+
+  <path d="M70 866 H1530" stroke="#f1efe6" stroke-opacity="0.12"/>
+  <text x="70" y="889" fill="#8f8c80" font-size="12" letter-spacing="3">FIRST REAL CARD ORDER, BENCH TEST: CHARGED → VERIFIED → MARKED PAID IN 12 s → ON SCREEN → TICKET PRINTED</text>
+  <text x="1530" y="889" fill="#4fb58c" font-size="12" letter-spacing="3" text-anchor="end">FAISELTAJIRAN.COM</text>
+</svg>

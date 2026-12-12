@@ -323,8 +323,52 @@ export const projects = [
     ],
   },
   {
-    slug: 'alitherep',
+    slug: 'zamani-grill',
     nr: '09',
+    group: 'Client · Web + ordering platform',
+    title: 'Zamani Grill',
+    hue: '#4fb58c',
+    motif: 'zamani',
+    category: 'Restaurant Ordering Platform',
+    year: '2026',
+    role: 'Designer · Engineer · Webmaster (client work)',
+    status: 'Live · Online ordering opened Dec 11, 2026',
+    scope: 'Redesign · Online ordering · Card payments · In-store order screen · 5 languages',
+    link: { href: 'https://zamanigrill.com', label: 'zamanigrill.com' },
+    tagline: 'A neighborhood grill, redesigned, then taught to take its own orders: paid by card, <b>verified twice</b>, and on the kitchen’s screen in seconds.',
+    description: 'Redesign and first-party online ordering for Zamani Grill and Market, a Mediterranean grill and halal market in Spring, Texas: a five-language static site, hosted card payments checked twice before they are believed, and an in-store order screen with an alarm, ticket printing and refunds.',
+    thesis: [
+      'Zamani Grill &amp; Market has cooked on Louetta Road in Spring, Texas since 2008: a Mediterranean grill and a halal market under one family, now with two locations. Online it was <strong>two disconnected WordPress sites</strong>, one a decade old and one still reading “under construction”, and the only way to order from a phone was a delivery app. The job was one site for both locations, in the languages the neighborhood reads, where a hungry person reaches the menu in three taps and the order belongs to the restaurant.',
+      'The redesign is the visible half. Taking money for food is a different kind of software: <em>a paid order the kitchen never sees is the worst thing this site can do</em>, and the ordering system is built around that one failure. The browser is never trusted with a price. The site never touches a card. A payment is not believed until it has passed two checks. And a paid order sounds an alarm in the store until someone accepts it.',
+      'It went out in stages. The new site launched on the restaurant’s own domain on November 27, 2026, with ordering hidden behind a coming-soon notice. Ordering opened on December 11, after the card processor’s underwriting had reviewed the checkout, the order screen was set up at the store, and a real card payment had been followed from the phone to the printed ticket. It opened deliberately narrow: card only, pickup only, one location. Each of those limits is a setting, not a rewrite.',
+    ],
+    build: [
+      { label: 'REDESIGN', title: 'A menu card, not a template', body: 'One light, editorial system built on the idea of a printed menu: bright card stock, cedar-green ink, brass reserved for the market, and every price set in tabular mono so the columns line up. Fustat for headings, Red Hat Mono for prices and hours, system sans for body. The homepage puts three dishes with add buttons above the fold, because the menu is the product. No framework: one stylesheet and one script run every public page.' },
+      { label: 'CONTENT', title: 'The menu is data', body: 'All 62 dishes across ten courses, with their sizes, choices, prices and photos, live in one JSON file; the market and the two locations have their own. A dependency-free Node build script writes the menu, location cards, structured data and sitemap into the pages, and the server prices orders from that same file. Dish photos are cropped from the restaurant’s own studio shots. Market prices the owner has not confirmed yet render with an estimate mark instead of pretending.' },
+      { label: 'LANGUAGES', title: 'Five languages, three of them right-to-left', body: 'English, Arabic, Farsi, Hindi and Urdu from one switcher, 330+ translated strings each, chosen for the neighborhood the restaurant serves. Arabic, Farsi and Urdu mirror the whole layout right-to-left. Dish names, prices and phone numbers stay in Latin script and Western digits, so an order reads the same on both sides of the counter.' },
+      { label: 'ORDERING', title: 'The browser is never trusted with a price', body: 'The cart sends item ids and quantities. A serverless function re-prices every line from the catalog, rejects an unknown item instead of guessing, checks the kitchen is open with time left to cook, honors the staff’s pause switch, works out tax and a capped tip, and saves the order before anything else happens. An order that cannot be saved is refused: nobody is sent to pay for food the store cannot see. The endpoint answers only the site’s own pages and is rate-limited at the edge to eight attempts a minute per visitor.' },
+      { label: 'PAYMENTS', title: 'Two checks before a payment is believed', body: 'Customers pay on the gateway’s hosted page (Authorize.net Accept Hosted), so card data never touches the site. The gateway’s notice is accepted only if its HMAC-SHA512 signature verifies. Then the function asks the gateway directly for its own record: the right order number, approved, and <strong>exactly the amount the order came to</strong>. Only then is the order marked paid, and that mark is the one thing that makes it visible to the kitchen. A mismatch, a second payment or a fraud hold goes to a person, not the grill.' },
+      { label: 'ORDER SCREEN', title: 'An alarm until someone accepts', body: 'A staff-only page on a monitor in the store: New, In the kitchen, Ready for pickup. A new order sounds until it is accepted with a prep time. Cancelling a paid order voids or refunds it through the gateway, always the full payment recorded on that order and nothing else. The screen re-reads the database every ten seconds (live pushes only make it faster), shows a red banner after thirty seconds offline, switches between English and Arabic, totals the day along the bottom, and lets staff pause online ordering.' },
+      { label: 'TICKETS', title: 'A receipt printer driven by a web page', body: 'Each new order prints an 80mm kitchen ticket straight from the browser with no dialog, through Chrome’s kiosk printing. Getting the paper right took five test tickets on the bench with the store’s printer model. The fix was to set no page size at all: the page takes the driver’s paper and the printer trims the tail. A web page cannot see a printer, so a small PowerShell check on the store PC reports the printer’s state once a minute under its own device key.' },
+      { label: 'SAFETY NETS', title: 'Every minute, something checks', body: 'One scheduled function runs every minute. It looks for paid orders whose notice never arrived and finds the payment at the gateway. It claims any order nobody has accepted after three minutes for a backup alert by email or phone push, so two overlapping runs cannot both send it (the alert channels are the last piece being switched on). And it keeps three status lights honest on the order screen: internet, card gateway, printer. Times are stamped by the database, never by the store PC’s clock.' },
+      { label: 'ACCESS', title: 'Start from nothing, grant what each role needs', body: 'Postgres row-level security on every table. The site’s functions hold the secret key; staff are accounts on an explicit staff list, with sign-ups turned off; the public can do nothing. Staff can move an order through its steps and pause ordering, and the only orders they can create are ones marked as tests. Response headers restrict forms to the site itself and the gateway’s payment page, and a weekly security scan and automatic patching run on the repo.' },
+      { label: 'LAUNCH', title: 'Gates, not a date', body: 'Before the switch: privacy, terms and refund pages and a reviewable checkout for the card processor’s underwriting; the order screen in place; and one real card order followed all the way through. It was paid, verified and marked paid twelve seconds later, shown on the screen and printed without a click, then cancelled from the screen and voided at the gateway. The public switch is an environment variable: until it is on, the order endpoint answers closed. Old WordPress URLs redirect to their new pages, and each location carries its own Restaurant or GroceryStore structured data.' },
+    ],
+    signals: [
+      { value: '62', label: 'DISHES ORDERABLE, PRICED BY THE SERVER' },
+      { value: '5', label: 'LANGUAGES · 3 RIGHT-TO-LEFT' },
+      { value: '2', label: 'CHECKS BEFORE A PAYMENT IS BELIEVED' },
+      { value: '12s', label: 'CARD CHARGED → VERIFIED AND MARKED PAID, FIRST REAL ORDER' },
+    ],
+    stack: ['HTML · CSS · vanilla JS', 'JSON content · Node build script', 'Netlify Functions · Edge rate limits · scheduled functions', 'Authorize.net Accept Hosted · signed webhooks', 'Supabase Postgres · RLS · Realtime', 'i18n ×5 · RTL', 'JSON-LD · Restaurant · GroceryStore · Menu', '80mm receipt printer · Chrome kiosk printing', 'PowerShell device check', 'Google Tag Manager · GA4', 'Dependabot · weekly security scan', 'Claude Code'],
+    proves: [
+      'Client work where the stakes are someone’s dinner and someone’s money. The design is the part a customer sees. The engineering is in what happens when things go wrong: a payment notice that never arrives, a screen that goes dark, a printer out of paper, a cancelled order that needs its money back. All of it runs on static pages, nine serverless functions and one Postgres database, with no framework and no npm dependencies, and it opened only after a real order had made the whole trip.',
+    ],
+  },
+
+  {
+    slug: 'alitherep',
+    nr: '10',
     group: 'Client · Web design',
     title: 'AliTheRep',
     hue: '#c8ff3d',
@@ -360,7 +404,7 @@ export const projects = [
 
   {
     slug: 'cruise-reels',
-    nr: '16',
+    nr: '17',
     group: 'Work improvisation · PTC',
     title: 'Cruise Reels',
     hue: '#ff4f9a',
@@ -395,7 +439,7 @@ export const projects = [
 
   {
     slug: 'newspeed',
-    nr: '10',
+    nr: '11',
     group: 'Client · Web design',
     title: 'Newspeed',
     hue: '#ff3d3d',
@@ -428,7 +472,7 @@ export const projects = [
 
   {
     slug: 'mwwrenovations',
-    nr: '11',
+    nr: '12',
     group: 'Client \u00b7 Web design',
     title: 'MWW Renovations',
     hue: '#ff6a13',
@@ -468,7 +512,7 @@ export const projects = [
 
   {
     slug: 'lifestyle-revolution',
-    nr: '12',
+    nr: '13',
     group: 'Client \u00b7 Web design',
     title: 'Lifestyle Revolution',
     hue: '#a9cdea',
@@ -511,7 +555,7 @@ export const projects = [
 
   {
     slug: 'ptc-promotions',
-    nr: '15',
+    nr: '16',
     group: 'Work improvisation · PTC',
     title: 'PTC Promotions',
     hue: '#38b6ff',
@@ -545,7 +589,7 @@ export const projects = [
 
   {
     slug: 'ptc-ai-operator',
-    nr: '13',
+    nr: '14',
     group: 'Work improvisation · PTC',
     title: 'PTC AI Operator',
     hue: '#e8b84b',
@@ -587,7 +631,7 @@ export const projects = [
 
   {
     slug: 'ghl-rc-bridge',
-    nr: '14',
+    nr: '15',
     group: 'Work improvisation · PTC',
     title: 'GHL×RC Bridge',
     hue: '#ffb02e',
@@ -601,7 +645,7 @@ export const projects = [
     description: 'A bidirectional SMS/MMS bridge between RingCentral and GoHighLevel: webhook sync, conversation threading, and campaign keyword automation on Netlify Functions.',
     thesis: [
       'At Professional Travel Center, the phones live on RingCentral and the CRM lives in GoHighLevel — and out of the box, neither knows the other exists. Every customer text was invisible to the system of record; every agent reply lived in the wrong tool.',
-      'No vendor sold the fix, so I built it: a <strong>bidirectional SMS/MMS bridge</strong>. Inbound texts thread into the right GHL conversation with contact upsert; agent replies in GHL go out through RingCentral and log back into the thread; and campaign keywords — the cruise-expo finalist numbers from №11 — trigger an automatic confirmation MMS. A phone line became an automation surface.',
+      'No vendor sold the fix, so I built it: a <strong>bidirectional SMS/MMS bridge</strong>. Inbound texts thread into the right GHL conversation with contact upsert; agent replies in GHL go out through RingCentral and log back into the thread; and campaign keywords — the cruise-expo finalist numbers from №16 — trigger an automatic confirmation MMS. A phone line became an automation surface.',
     ],
     build: [
       { label: 'INBOUND', title: 'RingCentral webhooks, handled properly', body: 'Message-store notifications with the RC validation-token handshake, full message fetch, phone-number contact matching with upsert, and conversation threading into GoHighLevel — <code>rc-inbound.js</code>.' },

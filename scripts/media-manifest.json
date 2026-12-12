@@ -318,5 +318,55 @@
       "h": 900,
       "wide": true
     }
+  ],
+  "zamani-grill": [
+    {
+      "file": "home.webp",
+      "alt": "zamanigrill.com homepage: headline Mediterranean grill and halal market, Spring, Texas on a card-stock ground, three dishes with add buttons under it and a framed photo of the shawarma chicken plate",
+      "caption": "HOME — CARD STOCK, CEDAR INK, THREE DISHES WITH ADD BUTTONS ABOVE THE FOLD",
+      "w": 1600,
+      "h": 1000,
+      "wide": true
+    },
+    {
+      "file": "menu.webp",
+      "alt": "Menu page with the ticket drawer open at the right: three lines, quantity steppers, subtotal, sales tax and a Pickup and pay button",
+      "caption": "MENU — 62 DISHES FROM ONE JSON FILE, THE TICKET OPEN AT THE SIDE",
+      "w": 1600,
+      "h": 1000,
+      "wide": false
+    },
+    {
+      "file": "checkout.webp",
+      "alt": "Checkout page: name and phone, pickup location, four pickup times, pay now online by card, a tip row with 15 percent selected, and the ticket totalled with tax and tip",
+      "caption": "CHECKOUT — PICKUP TIME, CARD ONLY, TIP WORKED OUT BEFORE TAX",
+      "w": 1600,
+      "h": 1000,
+      "wide": false
+    },
+    {
+      "file": "phones.webp",
+      "alt": "Three phone screens: the menu in English, the same menu in Arabic mirrored right-to-left, and the checkout ticket",
+      "caption": "PHONE — ENGLISH, ARABIC MIRRORED RIGHT-TO-LEFT, AND THE CHECKOUT TICKET",
+      "w": 1600,
+      "h": 1000,
+      "wide": true
+    },
+    {
+      "file": "order-path.svg",
+      "alt": "The order path in five stages: the phone sends item ids, the order function re-prices and saves, the customer pays on a hosted page, the signed notice passes two checks, and the paid order reaches the kitchen screen; below, four safety nets for a lost notice, an unaccepted order, a failed screen, printer or gateway, and a cancelled paid order",
+      "caption": "PHONE → RE-PRICE → HOSTED PAYMENT → TWO CHECKS → KITCHEN SCREEN, AND FOUR SAFETY NETS",
+      "w": 1600,
+      "h": 900,
+      "wide": true
+    },
+    {
+      "file": "kitchen.webp",
+      "alt": "The in-store order screen with demo orders: New, In the kitchen and Ready for pickup columns, waiting timers, accept buttons with prep times, three green status lights along the top and the day total along the bottom",
+      "caption": "ORDER SCREEN, DEMO DATA — ALARM UNTIL ACCEPTED, STATUS LIGHTS ON TOP, DAY TOTAL BELOW",
+      "w": 1600,
+      "h": 1000,
+      "wide": true
+    }
   ]
 }
