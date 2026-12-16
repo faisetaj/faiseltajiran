@@ -368,5 +368,63 @@
       "h": 1000,
       "wide": true
     }
+  ],
+  "seen-by-sophie": [
+    {
+      "file": "home.webp",
+      "alt": "seenbysophie.com homepage: the SEEN wordmark over a strip of black and white film frames, one frame in color with a hand-drawn ring around it, and the line The beauty of being seen",
+      "caption": "HOME — A CONTACT SHEET, ONE FRAME CIRCLED AND BROUGHT UP IN COLOR",
+      "w": 1600,
+      "h": 1000,
+      "wide": true
+    },
+    {
+      "file": "buccal.webp",
+      "alt": "Full-width photograph of gloved hands performing buccal massage, with the line You hold a lot. Your face doesn’t have to. and a Book The Buccal Release button",
+      "caption": "THE SIGNATURE — HER SPECIALTY LEADS, WITH ITS OWN BOOK BUTTON",
+      "w": 1600,
+      "h": 1000,
+      "wide": false
+    },
+    {
+      "file": "means.webp",
+      "alt": "Ivory section reading More than skincare, with three columns: Seen, Understood, Cared for, and a quote from Sophie",
+      "caption": "THE NAME, EXPLAINED — ONE IVORY SECTION IN A BLACK SITE",
+      "w": 1600,
+      "h": 1000,
+      "wide": false
+    },
+    {
+      "file": "treatment.webp",
+      "alt": "The Buccal Release treatment page: a framed photograph at the left, name, minutes, price, Book button and description at the right",
+      "caption": "A TREATMENT PAGE — ONE OF TWELVE, ALL BUILT FROM ONE FILE",
+      "w": 1600,
+      "h": 1000,
+      "wide": false
+    },
+    {
+      "file": "booking.webp",
+      "alt": "The same page with Boulevard’s booking panel open at the left, already on The Buccal Release",
+      "caption": "BOOKING — THE PANEL OPENS ON THE TREATMENT YOU WERE READING",
+      "w": 1600,
+      "h": 1000,
+      "wide": false
+    },
+    {
+      "file": "phones.webp",
+      "alt": "Three phone screens: the homepage film strip, the ivory Seen, Understood, Cared for section, and the treatment menu",
+      "caption": "ON A PHONE — FILM STRIP, IVORY SECTION, MENU",
+      "w": 1600,
+      "h": 1000,
+      "wide": true
+    },
+    {
+      "file": "booking-path.svg",
+      "alt": "How a treatment gets booked: one entry in the treatments file builds the menu row, the page, the search data and the share image; its Book button opens the booking panel on that treatment, or works as a plain link if the panel cannot load; eleven of twelve treatments open on themselves",
+      "caption": "ONE ENTRY → ONE PAGE → ONE BOOKING",
+      "w": 1600,
+      "h": 900,
+      "wide": true
+    }
   ]
 }

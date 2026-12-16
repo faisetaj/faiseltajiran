@@ -404,7 +404,7 @@ export const projects = [
 
   {
     slug: 'cruise-reels',
-    nr: '17',
+    nr: '18',
     group: 'Work improvisation · PTC',
     title: 'Cruise Reels',
     hue: '#ff4f9a',
@@ -554,8 +554,48 @@ export const projects = [
   },
 
   {
+    slug: 'seen-by-sophie',
+    nr: '14',
+    group: 'Client · Web design',
+    title: 'SEEN by Sophie',
+    hue: '#e6d3b3',
+    motif: 'seen',
+    category: 'Beauty & Skincare Web',
+    year: '2026',
+    role: 'Designer · Engineer (client work)',
+    status: 'Live · Launched Dec 6, 2026',
+    scope: 'Art direction · Web · Booking integration · SEO · Content migration',
+    link: { href: 'https://seenbysophie.com', label: 'seenbysophie.com' },
+    tagline: 'A one-woman skincare studio, shown as a strip of film, where <b>every treatment books itself</b>.',
+    description: 'Website for SEEN by Sophie, a solo esthetician’s studio in Spring, Texas: a film-strip design in black and ivory, a page for each of twelve treatments, booking that opens on the treatment you were reading about, and eight journal posts carried over at their old paths.',
+    thesis: [
+      'Sophie is a master aesthetician with more than sixteen years of practice, a studio of one in Spring, Texas, and a specialty most people have never heard of: buccal massage, which works the muscles of the face from inside the mouth. She was opening under a new name, SEEN, and asked for <strong>luxury high fashion, not a typical spa website</strong>. The visitor the site is built for is on a phone, deciding whether Sophie is worth the price and whether to book.',
+      'So the site is built like a photographer’s contact sheet, not a treatment menu. The photographs do the talking, her specialty leads, and the name explains itself: seen, understood, cared for. Underneath that is a plain rule: <em>from any treatment, booking is one tap away, and it opens on that treatment</em>.',
+    ],
+    build: [
+      { label: 'DIRECTIONS', title: 'Two working homepages, one chosen', body: 'Instead of mockups, Sophie got two complete, responsive homepages on a private link, to judge on her own phone. <strong>The Contact Sheet</strong>: black, film strips, hard light. <strong>The Cover</strong>: cream, set like a magazine. She chose the black one, with a splash of ivory, so the section that explains the name turns the page to ivory in the middle of the black.' },
+      { label: 'DESIGN', title: 'A contact sheet with one frame circled', body: 'Eight frames run across the top with sprocket holes, edge numbers and film markings, all in black and white. The chosen frame comes up in color and a grease-pencil ring draws itself around it. Tap another and the ring moves. Wide Archivo capitals carry the voice, upright Cormorant Garamond softens it, and a mono face does the film markings. Visitors who ask for reduced motion get the same page, still.' },
+      { label: 'BOOKING', title: 'The button knows which treatment', body: 'Booking and payment stay in Boulevard, the system the studio already runs on. Each Book button carries its treatment’s own service, so the panel slides over the page already open on it: eleven of the twelve treatments open on themselves, and the twelfth opens the full menu. Every button is also an ordinary link to the same place, so if the booking script is blocked or slow, the tap still works.' },
+      { label: 'CONTENT', title: 'One entry per treatment', body: 'Name, minutes, price, wording, photo and booking service sit together in one typed file. Astro builds the menu, the twelve treatment pages, their search data and their share images from it, so a price change is one line. Before launch every price was matched against the studio’s public booking page, and the differences went back to Sophie to settle.' },
+      { label: 'MIGRATION', title: 'Eight posts, same paths', body: 'Her earlier site had eight journal posts. All eight moved across and kept their <code>/post/</code> paths, old section paths redirect to their new pages, and the gaps were filled: a written description for every page, alt text for every photograph, and a working sitemap in place of an empty one.' },
+      { label: 'SEARCH', title: 'One business, one Sophie', body: 'Structured data describes the studio (<code>BeautySalon</code>, with its address, hours and service area), each treatment (<code>Service</code> with an <code>Offer</code>) and each post (<code>BlogPosting</code>), all pointing at the same business and the same person. Titles name the treatment and the towns she serves. Shared links show that page’s own photograph, cut to the right shape.' },
+      { label: 'LAUNCH', title: 'Switched over without touching her email', body: 'The site sat on a test address, closed to search engines by a single setting, until the domain was ready. Going live changed only the domain’s web records, because her email runs on the same domain. Security headers are set, and a weekly security scan and automatic patching run on the repo.' },
+    ],
+    signals: [
+      { value: '12', label: 'TREATMENTS, EACH WITH ITS OWN PAGE' },
+      { value: '11', label: 'OPEN BOOKING ON THEMSELVES' },
+      { value: '8', label: 'JOURNAL POSTS MOVED, PATHS KEPT' },
+      { value: '25', label: 'STATIC PAGES' },
+    ],
+    stack: ['Astro · static output', 'TypeScript content file', 'Markdown journal', 'CSS · vanilla JS', 'Archivo · Cormorant Garamond · Sometype Mono', 'Boulevard self-booking overlay', 'Astro responsive images', 'JSON-LD · BeautySalon · Service · BlogPosting', 'prefers-reduced-motion', 'Netlify', 'Dependabot · weekly security scan', 'Claude Code'],
+    proves: [
+      'Taste and plumbing in the same job. The film strip is what people remember. What the studio needs is quieter: a stranger reads about one treatment, taps once, and the booking panel is already open on it, in the system Sophie was using before I arrived. Nothing she relies on had to be replaced to make the front of it beautiful.',
+    ],
+  },
+
+  {
     slug: 'ptc-promotions',
-    nr: '16',
+    nr: '17',
     group: 'Work improvisation · PTC',
     title: 'PTC Promotions',
     hue: '#38b6ff',
@@ -589,7 +629,7 @@ export const projects = [
 
   {
     slug: 'ptc-ai-operator',
-    nr: '14',
+    nr: '15',
     group: 'Work improvisation · PTC',
     title: 'PTC AI Operator',
     hue: '#e8b84b',
@@ -631,7 +671,7 @@ export const projects = [
 
   {
     slug: 'ghl-rc-bridge',
-    nr: '15',
+    nr: '16',
     group: 'Work improvisation · PTC',
     title: 'GHL×RC Bridge',
     hue: '#ffb02e',
@@ -645,7 +685,7 @@ export const projects = [
     description: 'A bidirectional SMS/MMS bridge between RingCentral and GoHighLevel: webhook sync, conversation threading, and campaign keyword automation on Netlify Functions.',
     thesis: [
       'At Professional Travel Center, the phones live on RingCentral and the CRM lives in GoHighLevel — and out of the box, neither knows the other exists. Every customer text was invisible to the system of record; every agent reply lived in the wrong tool.',
-      'No vendor sold the fix, so I built it: a <strong>bidirectional SMS/MMS bridge</strong>. Inbound texts thread into the right GHL conversation with contact upsert; agent replies in GHL go out through RingCentral and log back into the thread; and campaign keywords — the cruise-expo finalist numbers from №16 — trigger an automatic confirmation MMS. A phone line became an automation surface.',
+      'No vendor sold the fix, so I built it: a <strong>bidirectional SMS/MMS bridge</strong>. Inbound texts thread into the right GHL conversation with contact upsert; agent replies in GHL go out through RingCentral and log back into the thread; and campaign keywords — the cruise-expo finalist numbers from №17 — trigger an automatic confirmation MMS. A phone line became an automation surface.',
     ],
     build: [
       { label: 'INBOUND', title: 'RingCentral webhooks, handled properly', body: 'Message-store notifications with the RC validation-token handshake, full message fetch, phone-number contact matching with upsert, and conversation threading into GoHighLevel — <code>rc-inbound.js</code>.' },

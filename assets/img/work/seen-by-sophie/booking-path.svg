@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#e6d3b3"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="900" fill="#0b0a09"/>
+  <g stroke="#f3ecdf" stroke-opacity="0.03">
+    <path d="M0 150 H1600 M0 300 H1600 M0 450 H1600 M0 600 H1600 M0 750 H1600"/>
+    <path d="M200 0 V900 M400 0 V900 M600 0 V900 M800 0 V900 M1000 0 V900 M1200 0 V900 M1400 0 V900"/>
+  </g>
+
+  <!-- header -->
+  <text x="70" y="78" fill="#e6d3b3" font-size="15" letter-spacing="5">ONE ENTRY → ONE PAGE → ONE BOOKING</text>
+  <text x="70" y="120" fill="#f3ecdf" font-size="34" font-weight="700" letter-spacing="1">THE BUTTON KNOWS WHICH TREATMENT</text>
+  <text x="1530" y="78" fill="#a79e90" font-size="13" letter-spacing="3" text-anchor="end">SEEN BY SOPHIE — HOW A TREATMENT GETS BOOKED</text>
+  <path d="M70 145 H1530" stroke="#f3ecdf" stroke-opacity="0.12"/>
+
+  <!-- 01 the entry -->
+  <g>
+    <rect x="70" y="190" width="440" height="400" rx="14" fill="#161311" stroke="#f3ecdf" stroke-opacity="0.2"/>
+    <text x="94" y="228" fill="#e6d3b3" font-size="13" letter-spacing="3">01 · ONE ENTRY — treatments.ts</text>
+    <text x="94" y="270" fill="#f3ecdf" font-size="24" font-weight="700">THE BUCCAL RELEASE</text>
+    <path d="M94 292 H486" stroke="#f3ecdf" stroke-opacity="0.1"/>
+    <g font-size="14">
+      <text x="94" y="326" fill="#f3ecdf">slug</text><text x="210" y="326" fill="#a79e90">the-buccal-release</text>
+      <text x="94" y="358" fill="#f3ecdf">group</text><text x="210" y="358" fill="#a79e90">sculpt + skin</text>
+      <text x="94" y="390" fill="#f3ecdf">minutes</text><text x="210" y="390" fill="#a79e90">75</text>
+      <text x="94" y="422" fill="#f3ecdf">price</text><text x="210" y="422" fill="#a79e90">one line to change</text>
+      <text x="94" y="454" fill="#f3ecdf">img + alt</text><text x="210" y="454" fill="#a79e90">photo, described</text>
+      <text x="94" y="486" fill="#f3ecdf">read</text><text x="210" y="486" fill="#a79e90">two journal posts</text>
+      <text x="94" y="518" fill="#e6d3b3" font-weight="700">blvd</text><text x="210" y="518" fill="#e6d3b3">category + service id</text>
+    </g>
+    <text x="94" y="562" fill="#a79e90" font-size="13">the last field is what makes it bookable</text>
+  </g>
+  <path d="M514 390 H564" stroke="#e6d3b3" stroke-width="2.5" marker-end="url(#arr)"/>
+
+  <!-- 02 the build -->
+  <g>
+    <rect x="572" y="190" width="440" height="400" rx="14" fill="#161311" stroke="#f3ecdf" stroke-opacity="0.2"/>
+    <text x="596" y="228" fill="#e6d3b3" font-size="13" letter-spacing="3">02 · THE BUILD — ASTRO, STATIC</text>
+    <text x="596" y="270" fill="#f3ecdf" font-size="24" font-weight="700">EVERYWHERE IT APPEARS</text>
+    <path d="M596 292 H988" stroke="#f3ecdf" stroke-opacity="0.1"/>
+    <g font-size="15" font-weight="700" fill="#f3ecdf">
+      <text x="596" y="328">MENU ROW</text>
+      <text x="596" y="392">ITS OWN PAGE</text>
+      <text x="596" y="456">SEARCH DATA</text>
+      <text x="596" y="520">SHARE IMAGE</text>
+    </g>
+    <g font-size="13" fill="#a79e90">
+      <text x="596" y="350">name, line, minutes, price</text>
+      <text x="596" y="414">/treatments/the-buccal-release/</text>
+      <text x="596" y="478">Service · Offer · BreadcrumbList</text>
+      <text x="596" y="542">the treatment’s photo, cut to the wide shape</text>
+    </g>
+  </g>
+  <path d="M1016 390 H1066" stroke="#e6d3b3" stroke-width="2.5" marker-end="url(#arr)"/>
+
+  <!-- 03 the button -->
+  <g>
+    <rect x="1074" y="190" width="456" height="400" rx="14" fill="#161311" stroke="#e6d3b3" stroke-opacity="0.24" stroke-width="8"/>
+    <rect x="1074" y="190" width="456" height="400" rx="14" fill="none" stroke="#e6d3b3" stroke-opacity="0.75" stroke-width="2"/>
+    <text x="1098" y="228" fill="#e6d3b3" font-size="13" letter-spacing="3">03 · THE BOOK BUTTON</text>
+    <rect x="1098" y="250" width="290" height="46" fill="#f3ecdf"/>
+    <text x="1243" y="279" fill="#0b0a09" font-size="13" letter-spacing="2" text-anchor="middle" font-weight="700">BOOK THE BUCCAL RELEASE</text>
+
+    <path d="M1112 300 V352" stroke="#e6d3b3" stroke-width="2.5" marker-end="url(#arr)"/>
+    <text x="1132" y="332" fill="#e6d3b3" font-size="11" letter-spacing="2">BOOKING SCRIPT LOADED</text>
+    <rect x="1098" y="358" width="408" height="74" rx="10" fill="#e6d3b3" fill-opacity="0.12" stroke="#e6d3b3" stroke-opacity="0.55"/>
+    <text x="1116" y="389" fill="#f3ecdf" font-size="15" font-weight="700">PANEL SLIDES OVER THE PAGE</text>
+    <text x="1116" y="413" fill="#a79e90" font-size="13">already open on this treatment</text>
+
+    <path d="M1112 440 V488" stroke="#a79e90" stroke-width="2" stroke-dasharray="5 5"/>
+    <text x="1132" y="470" fill="#a79e90" font-size="11" letter-spacing="2">BLOCKED, SLOW OR FAILED</text>
+    <rect x="1098" y="492" width="408" height="74" rx="10" fill="none" stroke="#a79e90" stroke-opacity="0.7" stroke-dasharray="6 6"/>
+    <text x="1116" y="523" fill="#f3ecdf" font-size="15" font-weight="700">IT IS STILL A LINK</text>
+    <text x="1116" y="547" fill="#a79e90" font-size="13">same treatment, on the booking page itself</text>
+  </g>
+
+  <!-- twelve treatments -->
+  <text x="70" y="640" fill="#e6d3b3" font-size="13" letter-spacing="4">TWELVE TREATMENTS — ELEVEN OPEN ON THEMSELVES, ONE OPENS THE FULL MENU</text>
+  <g fill="#e6d3b3" fill-opacity="0.16" stroke="#e6d3b3" stroke-opacity="0.6">
+    <rect x="70" y="660" width="110" height="34"/><rect x="192.7" y="660" width="110" height="34"/><rect x="315.4" y="660" width="110" height="34"/><rect x="438.1" y="660" width="110" height="34"/><rect x="560.8" y="660" width="110" height="34"/><rect x="683.5" y="660" width="110" height="34"/><rect x="806.2" y="660" width="110" height="34"/><rect x="928.9" y="660" width="110" height="34"/><rect x="1051.6" y="660" width="110" height="34"/><rect x="1174.3" y="660" width="110" height="34"/><rect x="1297" y="660" width="110" height="34"/>
+  </g>
+  <rect x="1419.7" y="660" width="110" height="34" fill="none" stroke="#a79e90" stroke-opacity="0.7" stroke-dasharray="6 6"/>
+
+  <!-- callouts -->
+  <g>
+    <rect x="70" y="724" width="715" height="112" rx="12" fill="#161311" stroke="#f3ecdf" stroke-opacity="0.2"/>
+    <text x="94" y="754" fill="#e6d3b3" font-size="12" letter-spacing="3">PAYMENTS</text>
+    <text x="94" y="784" fill="#f3ecdf" font-size="17" font-weight="700">THE SITE NEVER HANDLES ONE</text>
+    <text x="94" y="812" fill="#a79e90" font-size="13">booking, calendar and cards stay in Boulevard, the system the studio already runs on</text>
+    <rect x="815" y="724" width="715" height="112" rx="12" fill="#161311" stroke="#f3ecdf" stroke-opacity="0.2"/>
+    <text x="839" y="754" fill="#e6d3b3" font-size="12" letter-spacing="3">NO SERVICE ID YET</text>
+    <text x="839" y="784" fill="#f3ecdf" font-size="17" font-weight="700">THE FULL MENU, NEVER A DEAD END</text>
+    <text x="839" y="812" fill="#a79e90" font-size="13">a treatment not yet open for online booking still leads somewhere useful</text>
+  </g>
+
+  <path d="M70 866 H1530" stroke="#f3ecdf" stroke-opacity="0.12"/>
+  <text x="70" y="889" fill="#a79e90" font-size="12" letter-spacing="3">LIVE AT SEENBYSOPHIE.COM SINCE 6 DEC 2026 · 25 PAGES · STATIC</text>
+  <text x="1530" y="889" fill="#e6d3b3" font-size="12" letter-spacing="3" text-anchor="end">FAISELTAJIRAN.COM</text>
+</svg>

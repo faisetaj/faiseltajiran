@@ -414,6 +414,12 @@ document.documentElement.classList.add('js')</script>
 
   /* ── proof strip ── */
   .proof { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 18px; }
+  /* five cards: two across the top, three below, so no row is left short */
+  @media (min-width: 1000px) {
+    .proof { grid-template-columns: repeat(6, 1fr); }
+    .proof .shot { grid-column: span 2; }
+    .proof .shot:nth-child(-n+2) { grid-column: span 3; }
+  }
   .shot { border: 1px solid var(--line); border-radius: 14px; overflow: hidden; background: var(--bg-2);
     display: flex; flex-direction: column; transition: border-color .35s, transform .35s var(--ease); }
   .shot:hover { border-color: color-mix(in srgb, var(--hl) 45%, transparent); transform: translateY(-4px); }
@@ -644,6 +650,18 @@ document.documentElement.classList.add('js')</script>
       look at them on your phone.</p>
 
     <div class="proof" data-fade>
+      <a class="shot" href="https://seenbysophie.com" target="_blank" rel="noopener">
+        <div class="shot__bar"><i></i><i></i><i></i><span class="shot__url">seenbysophie.com</span></div>
+        <img src="/assets/img/studio/seenbysophie.webp" width="880" height="550" loading="lazy" decoding="async"
+             alt="SEEN by Sophie website — a strip of black and white film frames with one circled in color, reading The beauty of being seen." />
+        <div class="shot__cap">
+          <b>SEEN by Sophie</b>
+          <span>Solo skincare studio in Spring. A page for every treatment, and a Book button that
+            opens on the one you were reading about.</span>
+          <div class="shot__tags"><i>Beauty &amp; skincare</i><i>Online booking</i><i>Art direction</i></div>
+        </div>
+      </a>
+
       <a class="shot" href="https://www.mwwrenovations.com" target="_blank" rel="noopener">
         <div class="shot__bar"><i></i><i></i><i></i><span class="shot__url">mwwrenovations.com</span></div>
         <img src="/assets/img/studio/mww.webp" width="880" height="550" loading="lazy" decoding="async"
@@ -694,7 +712,7 @@ document.documentElement.classList.add('js')</script>
     </div>
 
     <p class="kw" data-fade>More, including full case studies:
-      <a href="/#work">see all seventeen builds →</a></p>
+      <a href="/#work">see all eighteen builds →</a></p>
   </div>
 </section>
 
