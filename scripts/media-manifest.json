@@ -426,5 +426,179 @@
       "h": 900,
       "wide": true
     }
+  ],
+  "luxe-travel": [
+    {
+      "file": "home.webp",
+      "alt": "luxetravelwithsteph.com homepage: the words Travel, tailored. in wide white capitals over an aerial film of a beach, with a Start a trip button",
+      "caption": "HOME — AN AERIAL BEACH FILM, ONE LINE, ONE BUTTON",
+      "w": 1600,
+      "h": 1000,
+      "wide": true
+    },
+    {
+      "file": "arrange.webp",
+      "alt": "The What I arrange section: six photo cards for hotels and resorts, cruises, flights, getting around, experiences and the whole journey",
+      "caption": "WHAT SHE ARRANGES — SIX SERVICES, EACH WITH ITS OWN PAGE",
+      "w": 1600,
+      "h": 1000,
+      "wide": false
+    },
+    {
+      "file": "plan.webp",
+      "alt": "The trip-inquiry page headed Tell me about the trip, with fields for name and email and a black panel explaining what happens next",
+      "caption": "THE INQUIRY FORM — AND WHAT HAPPENS NEXT, SAID UP FRONT",
+      "w": 1600,
+      "h": 1000,
+      "wide": false
+    },
+    {
+      "file": "studio.webp",
+      "alt": "The private Studio dashboard on sample data: counts of new inquiries, trips in draft and upcoming departures, with lists headed Needs a reply and Next departures",
+      "caption": "THE STUDIO — HER DAY AT A GLANCE (SAMPLE DATA)",
+      "w": 1600,
+      "h": 1000,
+      "wide": false
+    },
+    {
+      "file": "trip.webp",
+      "alt": "The Studio trip editor on sample data: client and trip fields at the left, and at the right a preview of the email the client will receive, with a View your itinerary button",
+      "caption": "THE TRIP EDITOR — THE PREVIEW IS THE EMAIL (SAMPLE DATA)",
+      "w": 1600,
+      "h": 1000,
+      "wide": false
+    },
+    {
+      "file": "phones.webp",
+      "alt": "Three phone screens: the homepage beach film, the trip-inquiry form, and the five steps of how it works",
+      "caption": "ON A PHONE — HOME, THE FORM, HOW IT WORKS",
+      "w": 1600,
+      "h": 1000,
+      "wide": true
+    },
+    {
+      "file": "lead-path.svg",
+      "alt": "Where a trip inquiry goes: the form posts to one server function that checks every field, saves the inquiry, alerts the advisor first and then answers the visitor. The inquiry lands in her Studio, in her inbox with a backup copy, and the visitor gets a reply. If the database is unreachable the email becomes the record; if one mailbox fails the other still gets it; if nothing got through the visitor is told; a filled trap field is flagged, not discarded",
+      "caption": "ONE FORM → ONE FUNCTION → THREE PLACES",
+      "w": 1600,
+      "h": 900,
+      "wide": true
+    }
+  ],
+  "empyrean": [
+    {
+      "file": "home.webp",
+      "alt": "empyreanbeautyparlor.com homepage: the name Empyrean Beauty in a light serif on white, beside a photograph of long golden-blonde waves, with Book Now and View Pricing buttons",
+      "caption": "HOME — WHITE, SERIF, AND THE WORK ITSELF",
+      "w": 1600,
+      "h": 1000,
+      "wide": true
+    },
+    {
+      "file": "services.webp",
+      "alt": "The Extensions, Color and Cut section: two tall photographs, a brunette client and a gentleman’s cut, above the Ladies and Gentlemen price cards",
+      "caption": "WHAT THE PARLOR DOES — TWO DOORS INTO THE PRICE LIST",
+      "w": 1600,
+      "h": 1000,
+      "wide": false
+    },
+    {
+      "file": "pricing.webp",
+      "alt": "The pricing page: Ladies and Gentlemen tabs, a Hair Extensions group with a Book link beside its heading, and prices listed as starting points",
+      "caption": "PRICING — EVERY GROUP HAS ITS OWN BOOK LINK",
+      "w": 1600,
+      "h": 1000,
+      "wide": false
+    },
+    {
+      "file": "gallery.webp",
+      "alt": "The gallery page: a three-column wall of client hair photographs in blonde, copper and black",
+      "caption": "GALLERY — HER OWN CLIENTS, NO STOCK",
+      "w": 1600,
+      "h": 1000,
+      "wide": false
+    },
+    {
+      "file": "about.webp",
+      "alt": "The about page: a black and white portrait of the owner in a hairline frame, beside her name, title and three short paragraphs",
+      "caption": "THE PARLOR — ONE PORTRAIT, ONE FRAME THAT DRAWS ITSELF",
+      "w": 1600,
+      "h": 1000,
+      "wide": false
+    },
+    {
+      "file": "phones.webp",
+      "alt": "Three phone screens: the homepage, the Ladies pricing tab with a Book Now button, and the gallery",
+      "caption": "ON A PHONE — HOME, PRICING, GALLERY",
+      "w": 1600,
+      "h": 1000,
+      "wide": true
+    },
+    {
+      "file": "change-path.svg",
+      "alt": "How a change reaches the site: the owner either edits in the editor at /admin, where saving publishes, or texts the change, which is pasted into an issue. An agent that may only edit the content files opens a pull request, it is checked on a preview and merged. Both routes end in five content files that hold every word and price",
+      "caption": "TWO WAYS IN → ONE PLACE THE WORDS LIVE",
+      "w": 1600,
+      "h": 900,
+      "wide": true
+    }
+  ],
+  "ameze": [
+    {
+      "file": "home.webp",
+      "alt": "amezeskinelements.com homepage: the line Good skin isn’t luck. It’s protocol. on a pale rose ground beside a soft close-up of a face, with Book an appointment and View the menu buttons",
+      "caption": "HOME — PORCELAIN, THE THEME SHE CHOSE OF THREE",
+      "w": 1600,
+      "h": 1000,
+      "wide": true
+    },
+    {
+      "file": "menu.webp",
+      "alt": "The treatment menu: a first-visit notice, a row of category buttons with Injectables selected, treatments listed with prices, and a photograph from the studio at the right",
+      "caption": "THE TREATMENT MENU — MIRRORED FROM HER BOOKING SYSTEM EVERY DAY",
+      "w": 1600,
+      "h": 1000,
+      "wide": false
+    },
+    {
+      "file": "specials.webp",
+      "alt": "This month at Ameze: two promotion cards, each showing a whole portrait flyer with its title, price and description underneath",
+      "caption": "THIS MONTH — HER FLYERS, WHOLE, AS SHE POSTED THEM",
+      "w": 1600,
+      "h": 1000,
+      "wide": false
+    },
+    {
+      "file": "membership.webp",
+      "alt": "Membership and ways to pay: three cards for a monthly membership, splitting a payment over time, and a health-care credit card",
+      "caption": "MEMBERSHIP + WAYS TO PAY — THREE CARDS, ONE DECISION",
+      "w": 1600,
+      "h": 1000,
+      "wide": false
+    },
+    {
+      "file": "studios.webp",
+      "alt": "Two studios, one standard: the Houston and Richmond studios side by side with their addresses, days and hours",
+      "caption": "TWO STUDIOS — WHO IS WHERE, ON WHICH DAYS",
+      "w": 1600,
+      "h": 1000,
+      "wide": false
+    },
+    {
+      "file": "phones.webp",
+      "alt": "Three phone screens: the homepage, the treatment menu with its first-visit notice and category buttons, and this month’s promotion card",
+      "caption": "ON A PHONE — HOME, THE MENU, THIS MONTH",
+      "w": 1600,
+      "h": 1000,
+      "wide": true
+    },
+    {
+      "file": "sync-path.svg",
+      "alt": "How the menu stays true: the owner adds a service, changes a price or posts a promotion in her booking system. A daily sync reads her public services page with no login, maps categories, hides bookkeeping rows and publishes the result. The site’s treatment menu, monthly cards and Book buttons follow. Photographs are changed on her own private page, any other change goes through a form to a previewed edit, and a failed sync opens an issue",
+      "caption": "SHE EDITS ONE PLACE → THE SITE FOLLOWS",
+      "w": 1600,
+      "h": 900,
+      "wide": true
+    }
   ]
 }

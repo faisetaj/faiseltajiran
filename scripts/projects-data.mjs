@@ -404,7 +404,7 @@ export const projects = [
 
   {
     slug: 'cruise-reels',
-    nr: '18',
+    nr: '21',
     group: 'Work improvisation · PTC',
     title: 'Cruise Reels',
     hue: '#ff4f9a',
@@ -594,8 +594,130 @@ export const projects = [
   },
 
   {
-    slug: 'ptc-promotions',
+    slug: 'luxe-travel',
+    nr: '15',
+    group: 'Client · Web + back office',
+    title: 'Luxe Travel',
+    hue: '#cfa64a',
+    motif: 'luxe',
+    category: 'Travel Advisor Web + Back Office',
+    year: '2026',
+    role: 'Designer · Engineer (client work)',
+    status: 'Live in production',
+    scope: 'Web · Lead capture · Database + login · Email · Back office',
+    link: { href: 'https://luxetravelwithsteph.com', label: 'luxetravelwithsteph.com' },
+    tagline: 'A travel advisor’s website, and <b>the back office behind it</b> that she used to rent.',
+    description: 'Website and private back office for Luxe Travel with Steph, a one-person luxury travel practice: thirteen pages in white, black and gold, a trip-inquiry form built so a lead is never lost quietly, and a Studio where she builds an itinerary and sends it from her own domain.',
+    thesis: [
+      'Stephanie is a luxury travel advisor working on her own: hotels, cruises, flights, transfers, tours and whole itineraries, planned by one person. Her site lived on a hosted travel-agent platform that could not hold a custom inquiry form or her partner links. The same platform was where she typed up each trip so it could email the client a formal itinerary. Replacing the website meant replacing <strong>the tool she ran the practice on</strong>.',
+      'So this is two builds on one domain. The public site has one job: take a stranger who arrives from Instagram on a phone to the inquiry form, having already read what is complimentary and what may carry a fee. Behind a login sits the Studio, where each inquiry lands, becomes a trip, and goes out as an email from her own address. The brief for the look was short: <em>basic but modern and elegant, mostly white, and it has to feel like luxury</em>.',
+    ],
+    build: [
+      { label: 'DESIGN', title: 'White, black, and gold one word at a time', body: 'Pure white, true black, and a sand tone where the eye needs a rest. Gold comes only from her logo and from one word in a headline. There are no rules and no borders: structure comes from scale, space and the edge of a photograph. Wide Archivo capitals carry the headlines and Jost carries the reading. The opening is an aerial beach film that arrives as a still photograph first, and the motion is decoration: with reduced motion asked for, the page is complete without it.' },
+      { label: 'INTAKE', title: 'Three minutes, three places', body: 'The form asks where, roughly when (with a box for flexible dates), who is travelling, what to book, a budget and an occasion, in three short groups. One answer goes to three places: the inquiry is saved to her Studio, an alert reaches her inbox with every detail, and the visitor gets a reply in her voice that repeats the fee terms.' },
+      { label: 'RESILIENCE', title: 'A lead is never lost quietly', body: 'Her alert is sent before the visitor is told anything. If the database cannot be reached, the alert becomes the record and says so in its subject line. A second copy of every alert goes to a backup mailbox, each copy sent on its own so one bad address cannot block the other. Only if nothing got through does the visitor see an error, with her address in it. A filled spam trap is flagged for her to judge, never thrown away, because a browser’s autofill can fill it too.' },
+      { label: 'STUDIO', title: 'Inquiry in, itinerary out', body: 'Her private dashboard shows new inquiries and the next departures, every client with their trips and messages, and a trip editor for flights, stays, transfers and experiences, sorted by date for the client. One renderer draws the preview she sees and the email the client gets, so the two cannot differ. She sends herself a test, then sends the client her note with a link to the itinerary.' },
+      { label: 'ACCESS', title: 'The public site never touches the database', body: 'The forms post to six small server functions, which write with a key that never reaches a browser. There are seven tables and every one sits behind row-level security: being signed in is not enough, the account also has to be on the advisors list. A client’s itinerary link carries a long random key instead of a login, and the function behind it returns only the fields a client should see, with their first name only.' },
+      { label: 'PARTNERS', title: 'Recommendations, with the disclosure', body: 'She keeps a library of partner links, such as travel protection, data plans and tours, and ticks the ones that fit a trip. They appear in that client’s email and itinerary with a disclosure line. There is no public partners page: a link is a recommendation made to one client about one trip.' },
+      { label: 'DEMO', title: 'Tried before anything was connected', body: 'With no database configured, the Studio runs on sample data kept in the browser. She could click through the whole tool before an account or a key existed. The two Studio screenshots on this page are that mode: every name in them is a sample.' },
+      { label: 'LAUNCH OPS', title: 'Generated pages, counted leads, a rate limit', body: 'Eleven of the thirteen pages are written by one script, so their structure cannot drift apart. New sign-ups are switched off and a forgotten password is reset by a one-time link. Analytics count a sent inquiry as a lead. Security headers are set, the server functions accept sixty requests a minute from one visitor, and a weekly security scan and automatic patching run on the repo.' },
+    ],
+    signals: [
+      { value: '13', label: 'PUBLIC PAGES' },
+      { value: '6', label: 'SERVER FUNCTIONS, NO PACKAGES' },
+      { value: '7', label: 'TABLES, ALL ROW-LEVEL SECURED' },
+      { value: '0', label: 'BUILD STEPS · FRAMEWORKS' },
+    ],
+    stack: ['HTML · CSS · vanilla JS', 'Archivo · Jost', 'Netlify Functions', 'Netlify edge rate limit', 'Supabase Postgres · Auth', 'Row-level security', 'Resend', 'Python page generator', 'Google Analytics 4', 'prefers-reduced-motion', 'Dependabot · weekly security scan', 'Claude Code'],
+    proves: [
+      'A small business’s website is often the smaller half of the job. The larger half is the tool behind it: where a lead lands, who is told, what the client finally receives, and what happens on the day a service is down. This one replaced a rented platform with a database, a login and email from her own domain, and it assumes something will fail one day, so that when it does the lead still reaches her.',
+    ],
+  },
+
+  {
+    slug: 'empyrean',
+    nr: '16',
+    group: 'Client · Web design',
+    title: 'Empyrean Beauty',
+    hue: '#c9ccd3',
+    motif: 'empyrean',
+    category: 'Beauty Parlor Web',
+    year: '2026',
+    role: 'Designer · Engineer (client work)',
+    status: 'Live · Launched Sept 2026',
+    scope: 'Web · Content model · Owner’s editor · Booking links · Change requests',
+    link: { href: 'https://www.empyreanbeautyparlor.com', label: 'empyreanbeautyparlor.com' },
+    tagline: 'A beauty parlor’s site where the owner changes the words, and <b>a text message becomes a reviewed edit</b>.',
+    description: 'Website for Empyrean Beauty Parlor, a hair-extension specialist in New Caney, Texas: rebuilt from its 2022 original in black, white and chrome, with every word and price in five content files, an editor the owner signs into, and Book buttons that land on the right list in her booking system.',
+    thesis: [
+      'Empyrean Beauty Parlor is a by-appointment parlor in New Caney, Texas, run by Kayla, a stylist with twenty-three years behind her whose specialty is hair extensions. The business had changed since its 2022 website: it is a beauty parlor now, with no barbering, a new price list and a new booking system. The pages and copy of the 2022 site were recovered from the Internet Archive and <strong>rebuilt around the business as it is today</strong>.',
+      'A salon’s site goes stale in a particular way. A price changes, a service is added, and the person who knows is holding a blow-dryer, not a laptop. So the real design problem sat under the surface: <em>every word and price lives outside the code</em>, the owner can change them herself, and when she would rather just text me, that text can become the edit.',
+    ],
+    build: [
+      { label: 'DESIGN', title: 'Black, white and chrome', body: 'The palette comes from the logo: white and pale grey grounds, near-black type, silver-grey rules, and no gold anywhere. Cormorant Garamond sits over Inter, a modern reading of the original’s serif and sans pairing. The body grey was darkened, because the original only reached about 3.5 to 1 on white and failed the AA contrast standard. The old logo had the former business line baked into the image, so the monogram is paired with a typeset wordmark instead.' },
+      { label: 'MOTION', title: 'Two effects, redrawn for a light page', body: 'Hair-like strands drift behind the page, and a hairline frame draws itself around a photograph. Both are adapted from an open catalogue of Art Nouveau components that were gold on dark. Only the technique was kept: recolored to charcoal on white, at about a tenth of the original strength, with the ornament removed. A later pass cut what the drifting strands cost the processor.' },
+      { label: 'CONTENT', title: 'Five files hold every word', body: 'Contact details and homepage, the price list, the team, the gallery and the blog are five JSON files. Pages read from them, with no database and no request at runtime. Kayla signs in at <code>/admin</code> with her own password, changes a price in a form, and saving publishes it. She has no GitHub account and never sees a deploy.' },
+      { label: 'CHANGE REQUESTS', title: 'A text message becomes a pull request', body: 'When she texts a change instead, I paste it into an issue from my phone. An agent applies it inside a fence: it may touch only the five content files, it can open a pull request but never publish, and it asks a question when the request is vague or is not a wording change. The preview link shows the rendered page. I look, then merge.' },
+      { label: 'BOOKING', title: 'Book buttons that land in the right place', body: 'Scheduling and payment stay in Vagaro, the system she already runs on. One link in the editor drives every Book Now button. The Ladies and Gentlemen tabs open a filtered list, and four service groups carry their own Book link that scrolls her booking page to the matching category. The method that works and the two that do not are written down in the repo, so nobody has to find them again.' },
+      { label: 'PHOTOS', title: 'Her own work, with the location removed', body: 'The gallery is work from her chair, most of it straight off phones: large files, wide-gamut color, and GPS coordinates on about half. Each photo was turned upright, converted to sRGB, resized and saved with no metadata at all. Four stock images from the old site were dropped, because the gallery says it is work from these chairs.' },
+      { label: 'SEARCH + LAUNCH', title: 'Found by name and by specialty', body: 'The page describes itself to search engines as a <code>HairSalon</code> with its address and hours, the sitemap is generated on every build, and the title names the specialty and the town. The domain moved over with HTTPS, with the www address as the primary and the bare domain redirecting to it. Security headers, a weekly security scan and automatic patching run on the repo.' },
+    ],
+    signals: [
+      { value: '5', label: 'CONTENT FILES HOLD EVERY WORD' },
+      { value: '26', label: 'PRICES THE OWNER CAN EDIT' },
+      { value: '6', label: 'BOOK LINKS, EACH TO ITS OWN LIST' },
+      { value: '19', label: 'GALLERY PHOTOS, NONE STOCK' },
+    ],
+    stack: ['React 18', 'Vite 8', 'Tailwind 3', 'React Router 7', 'JSON content layer', 'Decap CMS · Git Gateway', 'GitHub Actions · Claude Code action', 'Vagaro booking links', 'Canvas 2D · SVG stroke animation', 'JSON-LD · HairSalon', 'Netlify', 'Dependabot · weekly security scan'],
+    proves: [
+      'The launch is the easy day. What decides whether a small-business site is still right a year later is how a change gets made, so this one was designed around that. The owner can make the change herself in a form, or send a text and get a reviewed edit back. Either way, the words live somewhere a mistake cannot break the page.',
+    ],
+  },
+
+  {
+    slug: 'ameze',
     nr: '17',
+    group: 'Client · Web + booking sync',
+    title: 'Ameze Skin Elements',
+    hue: '#e0929c',
+    motif: 'ameze',
+    category: 'Medical Spa Web',
+    year: '2026',
+    role: 'Designer · Engineer (client work)',
+    status: 'Live · Launched Sept 8, 2026',
+    scope: 'Web · Booking sync · Owner’s photo editor · Change requests · Financing page',
+    link: { href: 'https://amezeskinelements.com', label: 'amezeskinelements.com' },
+    tagline: 'A med spa’s site whose menu and specials <b>update themselves</b> from the booking system she already uses.',
+    description: 'Website for Ameze Skin Elements, a medical spa with studios in Houston and Richmond, Texas: a treatment menu and monthly specials that mirror the owner’s booking system every day, Book buttons that open on the right treatment, and a request form that turns her changes into reviewed edits.',
+    thesis: [
+      'Ameze Skin Elements is a medical spa run by Brenda, a medical esthetician and cosmetic injector, with a studio in Houston and a second in Richmond, Texas. Her services, prices and monthly promotions already lived in Vagaro, the system she takes bookings in. My first version gave her an editor for the menu on the website, which meant making every change twice. <strong>She found double entry unacceptable</strong>, and she was right: the second copy is always the one that goes stale.',
+      'So the site has no menu of its own. The treatment menu and the “This month” cards are a mirror of what she publishes for booking, refreshed every day. <em>She edits one place and the website follows</em>. Everything around that mirror is the part I designed: the surface, the booking handoff, and a way for her to ask for anything else.',
+    ],
+    build: [
+      { label: 'DIRECTIONS', title: 'Three themes built, one chosen', body: 'The site shipped with three complete looks on one set of tokens: Porcelain, Blush and Noir, switchable by a single attribute. Brenda lived with them and chose Porcelain, warm and pale with a rose accent. The first headline serif read like a newspaper to her, so headings moved to Jost over Inter. Prices and labels are set in a mono face so a price always reads as data.' },
+      { label: 'SYNC', title: 'The booking system is the menu', body: 'A daily job opens her public services page in a browser and reads the same catalogue a visitor would see: categories, services, prices, descriptions. It publishes them into the page through the site’s own content function. A short list hides bookkeeping rows, like fees, that are bookable but are not menu material. No login to her booking account is stored anywhere, because none is needed.' },
+      { label: 'SPECIALS', title: 'Her flyer, whole', body: 'She posts a monthly promotion with its flyer in the booking system, and the card appears on the site the next morning with her art, price and full wording. When she retires it, the card goes. The flyers are portrait, with the price and the terms at the bottom, so they are shown uncropped at full size, with her whole description. Every shortcut tried earlier hid exactly the part clients needed.' },
+      { label: 'BOOKING', title: 'The button opens the right thing', body: 'On a desktop, Book opens the booking screen over the page, already on the category that was tapped. On a phone it hands off to the booking page for that category instead, because the embedded version collapses to a bare button inside a frame on an iPhone. That was settled on a real phone, not in a simulator. A promotion opens booking with that exact service already chosen.' },
+      { label: 'REQUESTS', title: 'A form that becomes a reviewed edit', body: 'For everything else she fills in a short form. It opens an issue, an agent makes the change on its own branch and opens a pull request, the host builds a preview, and I approve it from a dashboard. The agent works to written rules: it never publishes, it asks when a request is unclear, and it never touches a booking link, a phone number, the legal text or her credential line. Asked to change a price, it points her back to the booking system, because the next sync would overwrite it.' },
+      { label: 'PHOTOS', title: 'The part she edits here', body: 'Photographs are hers to change without me: the menu’s rotating photo, the studio strip and the reviews corner, from a private page with her own passphrase. An upload goes into the repository and the page rebuilds. The menu photos follow the menu’s categories by order, so the sync can add or remove a category without leaving a photo pointing at nothing.' },
+      { label: 'SAFEGUARDS', title: 'A failed sync says so', body: 'A run started by hand is a dry run that only reports what would change, unless it is told to apply. If the daily run fails, it opens an issue and keeps adding to that one issue until it is fixed, so a stale menu is something I hear about. The server functions are rate-limited, security headers are set, and a weekly scan and automatic patching run on the repo.' },
+      { label: 'AROUND IT', title: 'Payment plans, reviews, first visit', body: 'A payment-plans page carries her two financing providers, with a small Pay over time button across the site. A reviews page shows her published booking reviews. A Before you book notice explains the first-visit exam on the homepage, in the booking screen and on the about page, so nobody meets it for the first time at checkout.' },
+    ],
+    signals: [
+      { value: '53', label: 'SERVICES MIRRORED, NONE TYPED TWICE' },
+      { value: '11', label: 'MENU CATEGORIES, FOLLOWING HERS' },
+      { value: '1', label: 'PLACE SHE EDITS PRICES' },
+      { value: '0', label: 'LOGINS TO HER ACCOUNT STORED' },
+    ],
+    stack: ['HTML · CSS · vanilla JS', 'Jost · Inter', 'Netlify · Netlify Functions', 'GitHub Actions · daily schedule', 'Puppeteer', 'Vagaro booking pages', 'JSON content + marked page regions', 'Claude Code action · pull-request previews', 'Netlify Forms', 'Netlify edge rate limit', 'Dependabot · weekly security scan'],
+    proves: [
+      'The best content system for a small business is usually the tool the owner already opens every morning. This site treats her booking system as the source of truth and builds everything else around not asking her to repeat herself: a mirror for the menu, a private page for photos, and a form for the rest that ends in a change I have looked at before it is live. The request pipeline first built here is the pattern behind the one I now set up for every client.',
+    ],
+  },
+
+  {
+    slug: 'ptc-promotions',
+    nr: '20',
     group: 'Work improvisation · PTC',
     title: 'PTC Promotions',
     hue: '#38b6ff',
@@ -629,7 +751,7 @@ export const projects = [
 
   {
     slug: 'ptc-ai-operator',
-    nr: '15',
+    nr: '18',
     group: 'Work improvisation · PTC',
     title: 'PTC AI Operator',
     hue: '#e8b84b',
@@ -671,7 +793,7 @@ export const projects = [
 
   {
     slug: 'ghl-rc-bridge',
-    nr: '16',
+    nr: '19',
     group: 'Work improvisation · PTC',
     title: 'GHL×RC Bridge',
     hue: '#ffb02e',
@@ -685,7 +807,7 @@ export const projects = [
     description: 'A bidirectional SMS/MMS bridge between RingCentral and GoHighLevel: webhook sync, conversation threading, and campaign keyword automation on Netlify Functions.',
     thesis: [
       'At Professional Travel Center, the phones live on RingCentral and the CRM lives in GoHighLevel — and out of the box, neither knows the other exists. Every customer text was invisible to the system of record; every agent reply lived in the wrong tool.',
-      'No vendor sold the fix, so I built it: a <strong>bidirectional SMS/MMS bridge</strong>. Inbound texts thread into the right GHL conversation with contact upsert; agent replies in GHL go out through RingCentral and log back into the thread; and campaign keywords — the cruise-expo finalist numbers from №17 — trigger an automatic confirmation MMS. A phone line became an automation surface.',
+      'No vendor sold the fix, so I built it: a <strong>bidirectional SMS/MMS bridge</strong>. Inbound texts thread into the right GHL conversation with contact upsert; agent replies in GHL go out through RingCentral and log back into the thread; and campaign keywords — the cruise-expo finalist numbers from №20 — trigger an automatic confirmation MMS. A phone line became an automation surface.',
     ],
     build: [
       { label: 'INBOUND', title: 'RingCentral webhooks, handled properly', body: 'Message-store notifications with the RC validation-token handshake, full message fetch, phone-number contact matching with upsert, and conversation threading into GoHighLevel — <code>rc-inbound.js</code>.' },

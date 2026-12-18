@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#c9ccd3"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="900" fill="#0a0b0d"/>
+  <g stroke="#f4f5f7" stroke-opacity="0.03">
+    <path d="M0 150 H1600 M0 300 H1600 M0 450 H1600 M0 600 H1600 M0 750 H1600"/>
+    <path d="M200 0 V900 M400 0 V900 M600 0 V900 M800 0 V900 M1000 0 V900 M1200 0 V900 M1400 0 V900"/>
+  </g>
+
+  <!-- header -->
+  <text x="70" y="78" fill="#c9ccd3" font-size="15" letter-spacing="5">TWO WAYS IN → ONE PLACE THE WORDS LIVE</text>
+  <text x="70" y="120" fill="#f4f5f7" font-size="34" font-weight="700" letter-spacing="1">A TEXT MESSAGE BECOMES A REVIEWED EDIT</text>
+  <text x="1530" y="78" fill="#8f96a3" font-size="13" letter-spacing="3" text-anchor="end">EMPYREAN BEAUTY PARLOR — HOW A CHANGE REACHES THE SITE</text>
+  <path d="M70 145 H1530" stroke="#f4f5f7" stroke-opacity="0.12"/>
+
+  <!-- A: the editor -->
+  <g>
+    <rect x="70" y="190" width="370" height="170" rx="14" fill="#14161a" stroke="#f4f5f7" stroke-opacity="0.2"/>
+    <text x="94" y="228" fill="#c9ccd3" font-size="13" letter-spacing="3">A · SHE DOES IT HERSELF</text>
+    <text x="94" y="268" fill="#f4f5f7" font-size="22" font-weight="700">THE EDITOR AT /ADMIN</text>
+    <text x="94" y="300" fill="#8f96a3" font-size="14">her own login, a form for each section</text>
+    <text x="94" y="324" fill="#8f96a3" font-size="14">no GitHub account, no deploy step</text>
+  </g>
+  <path d="M444 275 H1192" stroke="#c9ccd3" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="818" y="262" fill="#c9ccd3" font-size="12" letter-spacing="3" text-anchor="middle">SAVING PUBLISHES</text>
+
+  <!-- B: the text -->
+  <g>
+    <rect x="70" y="400" width="370" height="200" rx="14" fill="#14161a" stroke="#f4f5f7" stroke-opacity="0.2"/>
+    <text x="94" y="438" fill="#c9ccd3" font-size="13" letter-spacing="3">B · SHE TEXTS ME</text>
+    <text x="94" y="478" fill="#f4f5f7" font-size="22" font-weight="700">PASTED INTO AN ISSUE</text>
+    <text x="94" y="510" fill="#8f96a3" font-size="14">from a phone, her words as she sent them</text>
+    <rect x="94" y="530" width="322" height="46" rx="8" fill="none" stroke="#f4f5f7" stroke-opacity="0.28"/>
+    <text x="110" y="559" fill="#f4f5f7" font-size="14">“change the cut price to …”</text>
+  </g>
+  <path d="M444 500 H480" stroke="#c9ccd3" stroke-width="2.5" marker-end="url(#arr)"/>
+
+  <g>
+    <rect x="488" y="400" width="370" height="200" rx="14" fill="#14161a" stroke="#f4f5f7" stroke-opacity="0.2"/>
+    <text x="512" y="438" fill="#c9ccd3" font-size="13" letter-spacing="3">THE AGENT, FENCED IN</text>
+    <g font-size="14" fill="#f4f5f7">
+      <text x="512" y="474">may edit the content files, nothing else</text>
+      <text x="512" y="504">opens a pull request, never publishes</text>
+      <text x="512" y="534">asks when the request is vague</text>
+      <text x="512" y="564">declines layout, images, features</text>
+    </g>
+  </g>
+  <path d="M862 500 H898" stroke="#c9ccd3" stroke-width="2.5" marker-end="url(#arr)"/>
+
+  <g>
+    <rect x="906" y="400" width="250" height="200" rx="14" fill="#14161a" stroke="#f4f5f7" stroke-opacity="0.2"/>
+    <text x="930" y="438" fill="#c9ccd3" font-size="13" letter-spacing="3">THE GATE</text>
+    <text x="930" y="478" fill="#f4f5f7" font-size="22" font-weight="700">PREVIEW</text>
+    <text x="930" y="506" fill="#f4f5f7" font-size="22" font-weight="700">THEN MERGE</text>
+    <text x="930" y="540" fill="#8f96a3" font-size="14">the rendered page on</text>
+    <text x="930" y="562" fill="#8f96a3" font-size="14">a preview link; I look</text>
+  </g>
+  <path d="M1160 500 H1192" stroke="#c9ccd3" stroke-width="2.5" marker-end="url(#arr)"/>
+
+  <!-- content files -->
+  <g>
+    <rect x="1200" y="190" width="330" height="410" rx="14" fill="#14161a" stroke="#c9ccd3" stroke-opacity="0.24" stroke-width="8"/>
+    <rect x="1200" y="190" width="330" height="410" rx="14" fill="none" stroke="#c9ccd3" stroke-opacity="0.75" stroke-width="2"/>
+    <text x="1224" y="228" fill="#c9ccd3" font-size="13" letter-spacing="3">FIVE CONTENT FILES</text>
+    <text x="1224" y="268" fill="#f4f5f7" font-size="22" font-weight="700">EVERY WORD + PRICE</text>
+    <path d="M1224 290 H1506" stroke="#f4f5f7" stroke-opacity="0.1"/>
+    <g font-size="15">
+      <text x="1224" y="328" fill="#f4f5f7">site</text><text x="1330" y="328" fill="#8f96a3">contact, hours, home</text>
+      <text x="1224" y="364" fill="#f4f5f7">services</text><text x="1330" y="364" fill="#8f96a3">26 prices, book links</text>
+      <text x="1224" y="400" fill="#f4f5f7">team</text><text x="1330" y="400" fill="#8f96a3">the about page</text>
+      <text x="1224" y="436" fill="#f4f5f7">gallery</text><text x="1330" y="436" fill="#8f96a3">19 photos, described</text>
+      <text x="1224" y="472" fill="#f4f5f7">blog</text><text x="1330" y="472" fill="#8f96a3">the posts</text>
+    </g>
+    <path d="M1224 500 H1506" stroke="#f4f5f7" stroke-opacity="0.1"/>
+    <text x="1224" y="536" fill="#f4f5f7" font-size="15" font-weight="700">A CHANGE HERE REBUILDS THE SITE</text>
+    <text x="1224" y="564" fill="#8f96a3" font-size="14">the pages read from these files</text>
+  </g>
+
+  <!-- callouts -->
+  <text x="70" y="660" fill="#c9ccd3" font-size="13" letter-spacing="4">WHY IT IS SAFE TO LET AN AGENT NEAR A LIVE CLIENT SITE</text>
+  <g>
+    <rect x="70" y="684" width="474" height="140" rx="12" fill="#14161a" stroke="#f4f5f7" stroke-opacity="0.2"/>
+    <text x="94" y="716" fill="#8f96a3" font-size="12" letter-spacing="3">THE FENCE</text>
+    <text x="94" y="750" fill="#f4f5f7" font-size="17" font-weight="700">CONTENT FILES ONLY</text>
+    <text x="94" y="780" fill="#8f96a3" font-size="14">the worst case is a wrong word in a file,</text>
+    <text x="94" y="802" fill="#8f96a3" font-size="14">and the preview shows it before anyone else</text>
+
+    <rect x="563" y="684" width="474" height="140" rx="12" fill="#14161a" stroke="#f4f5f7" stroke-opacity="0.2"/>
+    <text x="587" y="716" fill="#8f96a3" font-size="12" letter-spacing="3">THE GATE</text>
+    <text x="587" y="750" fill="#f4f5f7" font-size="17" font-weight="700">A PULL REQUEST, NEVER A PUBLISH</text>
+    <text x="587" y="780" fill="#8f96a3" font-size="14">nothing reaches the live site without a look;</text>
+    <text x="587" y="802" fill="#8f96a3" font-size="14">there is no auto-merge</text>
+
+    <rect x="1056" y="684" width="474" height="140" rx="12" fill="#14161a" stroke="#f4f5f7" stroke-opacity="0.2"/>
+    <text x="1080" y="716" fill="#8f96a3" font-size="12" letter-spacing="3">THE REFUSAL</text>
+    <text x="1080" y="750" fill="#f4f5f7" font-size="17" font-weight="700">A QUESTION BEATS A GUESS</text>
+    <text x="1080" y="780" fill="#8f96a3" font-size="14">text it cannot find, or a change of meaning,</text>
+    <text x="1080" y="802" fill="#8f96a3" font-size="14">comes back as a comment, not an edit</text>
+  </g>
+
+  <path d="M70 866 H1530" stroke="#f4f5f7" stroke-opacity="0.12"/>
+  <text x="70" y="889" fill="#8f96a3" font-size="12" letter-spacing="3">LIVE AT EMPYREANBEAUTYPARLOR.COM SINCE SEPT 2026 · 5 CONTENT FILES · 26 PRICES</text>
+  <text x="1530" y="889" fill="#c9ccd3" font-size="12" letter-spacing="3" text-anchor="end">FAISELTAJIRAN.COM</text>
+</svg>

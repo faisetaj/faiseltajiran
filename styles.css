@@ -558,6 +558,8 @@ body.cursor-link .cursor__ring { transform: scale(1.6); border-color: var(--acce
 .case-meta > div:last-child { border-right: 0; }
 .case-meta .mono { color: var(--muted); font-size: 9px; display: block; margin-bottom: 8px; }
 .case-meta strong { font-weight: 640; font-size: 15px; letter-spacing: -0.01em; line-height: 1.3; display: block; }
+/* a long domain in the LIVE cell wraps instead of running off a phone screen */
+.case-meta strong a { overflow-wrap: anywhere; }
 
 .case-section { padding-top: clamp(70px, 11vh, 140px); }
 .case-section:last-of-type { padding-bottom: clamp(80px, 12vh, 150px); }

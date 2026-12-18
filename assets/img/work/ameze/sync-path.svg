@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" font-family="ui-monospace,'SF Mono',Menlo,Consolas,monospace">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#e0929c"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="900" fill="#0c0a0a"/>
+  <g stroke="#f6efee" stroke-opacity="0.03">
+    <path d="M0 150 H1600 M0 300 H1600 M0 450 H1600 M0 600 H1600 M0 750 H1600"/>
+    <path d="M200 0 V900 M400 0 V900 M600 0 V900 M800 0 V900 M1000 0 V900 M1200 0 V900 M1400 0 V900"/>
+  </g>
+
+  <!-- header -->
+  <text x="70" y="78" fill="#e0929c" font-size="15" letter-spacing="5">SHE EDITS ONE PLACE → THE SITE FOLLOWS</text>
+  <text x="70" y="120" fill="#f6efee" font-size="34" font-weight="700" letter-spacing="1">THE BOOKING SYSTEM IS THE MENU</text>
+  <text x="1530" y="78" fill="#a8999a" font-size="13" letter-spacing="3" text-anchor="end">AMEZE SKIN ELEMENTS — HOW THE MENU STAYS TRUE</text>
+  <path d="M70 145 H1530" stroke="#f6efee" stroke-opacity="0.12"/>
+
+  <!-- 01 -->
+  <g>
+    <rect x="70" y="190" width="420" height="370" rx="14" fill="#171313" stroke="#f6efee" stroke-opacity="0.2"/>
+    <text x="94" y="228" fill="#e0929c" font-size="13" letter-spacing="3">01 · WHERE SHE ALREADY WORKS</text>
+    <text x="94" y="270" fill="#f6efee" font-size="24" font-weight="700">HER BOOKING SYSTEM</text>
+    <path d="M94 292 H466" stroke="#f6efee" stroke-opacity="0.1"/>
+    <g font-size="16" font-weight="700" fill="#f6efee">
+      <text x="94" y="332">ADDS OR RETIRES A SERVICE</text>
+      <text x="94" y="396">CHANGES A PRICE</text>
+      <text x="94" y="460">POSTS THIS MONTH’S PROMOTION</text>
+    </g>
+    <g font-size="14" fill="#a8999a">
+      <text x="94" y="354">name, category, description</text>
+      <text x="94" y="418">regular, starting-at or promotional</text>
+      <text x="94" y="482">with her own flyer and terms</text>
+    </g>
+    <text x="94" y="536" fill="#a8999a" font-size="14">nothing is entered a second time</text>
+  </g>
+  <path d="M494 375 H540" stroke="#e0929c" stroke-width="2.5" marker-end="url(#arr)"/>
+
+  <!-- 02 -->
+  <g>
+    <rect x="548" y="190" width="440" height="370" rx="14" fill="#171313" stroke="#f6efee" stroke-opacity="0.2"/>
+    <text x="572" y="228" fill="#e0929c" font-size="13" letter-spacing="3">02 · EVERY MORNING</text>
+    <text x="572" y="270" fill="#f6efee" font-size="24" font-weight="700">THE DAILY SYNC</text>
+    <path d="M572 292 H964" stroke="#f6efee" stroke-opacity="0.1"/>
+    <g font-size="15" fill="#f6efee">
+      <text x="572" y="330">reads her public services page</text>
+      <text x="572" y="366">no login to her account, none stored</text>
+      <text x="572" y="402">maps her categories to the menu</text>
+      <text x="572" y="438">hides bookkeeping rows, like fees</text>
+      <text x="572" y="474">fetches each flyer at full size</text>
+      <text x="572" y="510">publishes through the site’s own function</text>
+    </g>
+    <text x="572" y="540" fill="#a8999a" font-size="14">a run by hand only reports, unless told to apply</text>
+  </g>
+  <path d="M992 375 H1038" stroke="#e0929c" stroke-width="2.5" marker-end="url(#arr)"/>
+
+  <!-- 03 -->
+  <g>
+    <rect x="1046" y="190" width="484" height="370" rx="14" fill="#171313" stroke="#e0929c" stroke-opacity="0.24" stroke-width="8"/>
+    <rect x="1046" y="190" width="484" height="370" rx="14" fill="none" stroke="#e0929c" stroke-opacity="0.75" stroke-width="2"/>
+    <text x="1070" y="228" fill="#e0929c" font-size="13" letter-spacing="3">03 · THE SITE</text>
+    <rect x="1070" y="250" width="436" height="84" rx="10" fill="#e0929c" fill-opacity="0.12" stroke="#e0929c" stroke-opacity="0.55"/>
+    <text x="1090" y="284" fill="#f6efee" font-size="17" font-weight="700">THE TREATMENT MENU</text>
+    <text x="1090" y="312" fill="#a8999a" font-size="14">11 categories, 53 services, her prices</text>
+    <rect x="1070" y="350" width="436" height="84" rx="10" fill="#e0929c" fill-opacity="0.12" stroke="#e0929c" stroke-opacity="0.55"/>
+    <text x="1090" y="384" fill="#f6efee" font-size="17" font-weight="700">THIS MONTH’S CARDS</text>
+    <text x="1090" y="412" fill="#a8999a" font-size="14">her whole flyer, her whole description</text>
+    <rect x="1070" y="450" width="436" height="84" rx="10" fill="none" stroke="#f6efee" stroke-opacity="0.3"/>
+    <text x="1090" y="484" fill="#f6efee" font-size="17" font-weight="700">EVERY BOOK BUTTON</text>
+    <text x="1090" y="512" fill="#a8999a" font-size="14">opens on that category, or that service</text>
+  </g>
+
+  <!-- the rest -->
+  <text x="70" y="616" fill="#e0929c" font-size="13" letter-spacing="4">EVERYTHING THE MIRROR DOES NOT COVER</text>
+  <g>
+    <rect x="70" y="640" width="350" height="180" rx="14" fill="#171313" stroke="#f6efee" stroke-opacity="0.2"/>
+    <text x="92" y="674" fill="#a8999a" font-size="12" letter-spacing="3">PHOTOGRAPHS</text>
+    <text x="92" y="710" fill="#f6efee" font-size="17" font-weight="700">HER OWN PRIVATE PAGE</text>
+    <text x="92" y="742" fill="#a8999a" font-size="14">menu photos, studio strip, reviews</text>
+    <text x="92" y="764" fill="#a8999a" font-size="14">corner; an upload rebuilds the page</text>
+
+    <rect x="440" y="640" width="350" height="180" rx="14" fill="#171313" stroke="#f6efee" stroke-opacity="0.2"/>
+    <text x="462" y="674" fill="#a8999a" font-size="12" letter-spacing="3">ANY OTHER CHANGE</text>
+    <text x="462" y="710" fill="#f6efee" font-size="17" font-weight="700">A FORM, THEN A PREVIEW</text>
+    <text x="462" y="742" fill="#a8999a" font-size="14">an agent drafts it on a branch;</text>
+    <text x="462" y="764" fill="#a8999a" font-size="14">I approve before it is live</text>
+
+    <rect x="810" y="640" width="350" height="180" rx="14" fill="#171313" stroke="#f6efee" stroke-opacity="0.2"/>
+    <text x="832" y="674" fill="#a8999a" font-size="12" letter-spacing="3">ASKED TO EDIT A PRICE</text>
+    <text x="832" y="710" fill="#f6efee" font-size="17" font-weight="700">THE AGENT SAYS WHERE</text>
+    <text x="832" y="742" fill="#a8999a" font-size="14">it points her to the booking system:</text>
+    <text x="832" y="764" fill="#a8999a" font-size="14">the next sync would overwrite it</text>
+
+    <rect x="1180" y="640" width="350" height="180" rx="14" fill="#171313" stroke="#f6efee" stroke-opacity="0.2" stroke-dasharray="6 6"/>
+    <text x="1202" y="674" fill="#a8999a" font-size="12" letter-spacing="3">THE SYNC FAILS</text>
+    <text x="1202" y="710" fill="#f6efee" font-size="17" font-weight="700">IT OPENS AN ISSUE</text>
+    <text x="1202" y="742" fill="#a8999a" font-size="14">one issue per failure, updated daily,</text>
+    <text x="1202" y="764" fill="#a8999a" font-size="14">so a stale menu is never silent</text>
+  </g>
+
+  <path d="M70 866 H1530" stroke="#f6efee" stroke-opacity="0.12"/>
+  <text x="70" y="889" fill="#a8999a" font-size="12" letter-spacing="3">LIVE AT AMEZESKINELEMENTS.COM SINCE 8 SEPT 2026 · 11 CATEGORIES · 53 SERVICES</text>
+  <text x="1530" y="889" fill="#e0929c" font-size="12" letter-spacing="3" text-anchor="end">FAISELTAJIRAN.COM</text>
+</svg>
